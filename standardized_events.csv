@@ -1,0 +1,400 @@
+event_id,platform,original_market_id,event_description,probability,confidence,resolution_date,volume,liquidity
+evt_0001,manifold,025cOptPN0,i go to work in person more than 8 times this month,0.44,0.1,2025-10-02T00:59:00,51.0,0.0
+evt_0002,manifold,zCtztZCQuS,aircraft will be in service with the indonesian air force in 2035 is selected,0.5,0.1,2034-12-31T23:59:00,0.0,0.0
+evt_0003,manifold,9yEUIs9yNd,daily coinflip,0.46,0.1,2025-09-05T04:59:00,3059.293717882832,0.0
+evt_0004,manifold,hu0c8chu82,us population growth rate for 2025 will be,0.86,0.1,2025-12-31T23:59:00,145.12850464076425,0.0
+evt_0005,manifold,zRsd9LyP6E,gerson boom plush,0.51,0.1,2026-01-02T04:59:00,11.0,0.0
+evt_0006,manifold,Lp2SNyOZ9N,the folded surviving player count reach 5 happens,0.12,0.1,2025-09-05T01:00:00,790.0,0.0
+evt_0007,manifold,9gLU9ddu6y,matt go to the gym before 16:00 on friday september 5th 2025,0.34,0.1,2025-09-05T16:59:00,31.0,0.0
+evt_0008,manifold,9u6c2C9psy,be the next host of the tonight show after jimmy fallon happens,0.97,0.1,2028-09-03T04:25:00,114.45203985198876,0.0
+evt_0009,manifold,q5Sy8lQ6Ny,be the next host of late nite after seth meyers happens,0.28,0.1,2028-09-03T04:24:00,300.0,0.0
+evt_0010,manifold,2pcIA2LLP0,"""yeh mera husan"" song video reaches 8m views by 7:00 pm",0.82,0.1,2025-09-03T19:59:00,3126.2821173911448,0.0
+evt_0011,manifold,qtIndZZl6L,jacory croskey-merritt record at least 1 yard in week 1,0.54,0.1,2025-09-08T00:59:00,103.0,0.0
+evt_0012,manifold,OEnycU96AC,how many successful starship splashdowns before successful starship catch,0.99,0.1,2027-01-01T03:13:00,461.233216860022,0.0
+evt_0013,manifold,9UAtg9dpRZ,successful starship splashdowns before orbital launch attempt,0.18,0.1,2026-01-01T03:01:00,538.0,0.0
+evt_0014,manifold,8A9lAgCPPc,sabalenka win the us open,0.35,0.1,2025-09-07T00:59:00,810.9543785253479,0.0
+evt_0015,manifold,CszCuCs9S5,daily coinflip,0.93,0.1,2025-09-05T01:00:00,114.00143881347904,0.0
+evt_0016,manifold,z69tnuZZNd,of the following will advance to tetr.io world championship top 32 is selected,0.02,0.1,2025-09-06T00:00:00,384.9061234483975,0.0
+evt_0017,manifold,RNIzp88tEp,how many people will attend the september 2025 dc forecasting & prediction markets meetup,0.67,0.1,2025-09-19T00:59:00,366.20175008488536,0.0
+evt_0018,manifold,lsuQ6znpEO,jose luis ricon dress up for halloween for any halloween in the 2020s,0.5,0.1,2025-09-04T16:52:23.097058,0.0,0.0
+evt_0019,manifold,9snyyqdO2t,"out of these university of washington professors, who is the best",0.5,0.1,2025-09-04T16:52:23.097058,0.0,0.0
+evt_0020,manifold,sIhyuygydR,how much would the s&p 500 change if donald trump died or became severely ill (enough to step down from office),0.65,0.1,2029-01-20T23:56:00,215.0,0.0
+evt_0021,manifold,CtyZss6Rpp,basedbeffjezos a true force of nature,0.5,0.1,2025-09-04T16:52:23.097058,0.0,0.0
+evt_0022,manifold,Suds2pyCOl,1st century bc judaism based or cringe,0.5,0.1,2025-09-04T16:52:23.097058,0.0,0.0
+evt_0023,manifold,tAqntpO9Eh,who will be elected president in 2028? (limited choices),0.45,0.1,2028-11-05T23:59:00,2022.6812887006768,0.0
+evt_0024,manifold,WLFRkm3PhJ,"""the cats are on to something"" make the top fifty posts in lesswrong is 2025 annual review",0.47,0.1,2027-02-01T00:00:00,164.0,0.0
+evt_0025,manifold,sAuUnQOIh8,trump go a full week without speaking live on camera before the end of 2026,0.65,0.1,2026-12-31T23:59:00,360.00768457320845,0.0
+evt_0026,manifold,n9tlAQRzug,5 republican members of congress call for trump to resign before the end of 2026,0.26,0.1,2026-12-31T23:59:00,608.3436595937218,0.0
+evt_0027,manifold,y0qlzgCCqI,will jose luis ricon ever get llm psychosis? (this includes psychosis from a close friend who acts like their dream llm),0.5,0.1,2025-09-04T16:52:23.097058,0.0,0.0
+evt_0028,manifold,pAy9znSRzP,how many of my markets will have fewer than 10 traders at the end of september,0.39,0.1,2025-10-01T07:59:00,130.0,0.0
+evt_0029,manifold,tQ6nROSS8s,how long do you intend to stay on manifold,0.5,0.1,2025-09-04T16:52:23.097058,0.0,0.0
+evt_0030,manifold,8ZpS8UuIcI,[new] how long do you plan on staying on manifold,0.5,0.1,2025-09-02T22:45:58.047000,0.0,0.0
+evt_0031,manifold,xmpauEXEer,"""what we learned trying to diff base and chat ..."" make the top fifty posts in lesswrong is 2025 annual review",0.62,0.1,2027-02-01T00:00:00,13.0,0.0
+evt_0032,manifold,Qu9ElPs8N5,"if you had to pick one, what did you think of the trump press conference",0.5,0.1,2025-09-04T16:52:23.097058,0.0,0.0
+evt_0033,manifold,OAUc2IIt0q,introducing: the manifold challenge (win ṁ35350+ 💵),0.5,0.1,2026-08-19T21:23:00,0.0,0.0
+evt_0034,manifold,zIO2ECtLZn,do you really care about what trump said in his announcement today (9/2),0.5,0.1,2025-09-03T21:10:00,0.0,0.0
+evt_0035,manifold,ctu6ONllZ2,what will be true of the white house window situation? [add answers],0.83,0.1,2025-10-02T20:43:00,164.0,0.0
+evt_0036,manifold,IsROzI6z9s,uk government approval below 10% by eoy,0.89,0.1,2025-12-31T23:59:00,585.7385445631006,0.0
+evt_0037,manifold,anoK4akwe8,"""⿻ plurality & 6pack.care"" make the top fifty posts in lesswrong is 2025 annual review",0.61,0.1,2027-02-01T00:00:00,18.0,0.0
+evt_0038,manifold,QZ6UtPZyu0,there be a break between chainsaw man chapters 214 and 215,0.04,0.1,2025-09-09T20:33:00,636.0,0.0
+evt_0039,manifold,Ady60NRuUP,trump mentions giuliani during press conference,0.58,0.1,2025-09-03T19:39:00,895.9874371066196,0.0
+evt_0040,manifold,ZQ2SdELnsL,trump declares he will invade venezuela,0.29,0.1,2025-09-03T19:34:00,1939.5925111039212,0.0
+evt_0041,manifold,6RCL9PStLp,how much earned income do you make per year,0.5,0.1,2025-09-02T20:50:18.899000,0.0,0.0
+evt_0042,manifold,ps8QUAQsu2,dyson swarm reaches earth is current energy generation level before ca high-speed rail is complete,0.05,0.1,2050-12-31T23:59:00,1165.0000000000002,0.0
+evt_0043,manifold,O8lq8phzLy,"my 3rd substack post exceeds 250 views before september 9th, 2025",0.93,0.1,2025-09-10T00:59:00,30.0,0.0
+evt_0044,manifold,22CyRRLOnq,who is/was the smartest human of all time,0.49,0.1,2025-12-31T17:35:00,42.0,0.0
+evt_0045,manifold,cuUqL0g26d,anthropic release a claude version > 4.1 before october 2025,0.83,0.1,2025-10-01T00:59:00,144.0,0.0
+evt_0046,manifold,6gySNEnnPE,the s&p 500 hit 6000 again before hitting 6500 again,0.38,0.1,2025-12-31T18:19:00,941.8765086025204,0.0
+evt_0047,manifold,hO2APdEEOS,@iruletheworlmo (user on x) recently claimed that openai has achieved agi do you agree with this claim,0.77,0.1,2025-12-31T17:00:00,2812.0,0.0
+evt_0048,manifold,AOZCOEZz69,jose luis ricon wholesome,0.5,0.1,2025-09-04T16:52:23.098058,0.0,0.0
+evt_0049,manifold,qPOP8p2py9,jose luis ricon become the subject of poetry,0.5,0.1,2025-09-04T16:52:23.098058,0.0,0.0
+evt_0050,manifold,Uph60ZIOs9,true or false: jose luis ricon is a true force of nature,0.5,0.1,2025-09-04T16:52:23.098058,0.0,0.0
+evt_0051,manifold,sE5EqynCpU,jose luis ricon get a pet stork,0.5,0.1,2025-09-04T16:52:23.098058,0.0,0.0
+evt_0052,manifold,h68P5h2yRz,jose luis ricon a royal descended from pelagius of asturias,0.5,0.1,2025-09-04T16:52:23.098058,0.0,0.0
+evt_0053,manifold,RtpAPgcLpC,i play magic the gathering this week,0.3,0.1,2025-09-09T17:12:00,34.0,0.0
+evt_0054,manifold,0q2Q0Od60g,"chiefs beat chargers in week 1 on september 5th, 2025",0.48,0.1,2025-09-07T00:59:00,2554.324303990801,0.0
+evt_0055,manifold,ZNONzRNPRR,jose luis ricon attend sensoria by 2030,0.5,0.1,2025-09-04T16:52:23.098058,0.0,0.0
+evt_0056,manifold,C2C0zO0OQc,llama 4 behemoth weights become publicly available happens,0.47,0.1,2026-09-02T16:45:00,10.0,0.0
+evt_0057,manifold,tA6OlAZ98S,is jesse han of morph labs funny,0.5,0.1,2025-09-04T16:52:23.098058,0.0,0.0
+evt_0058,manifold,s5sl5n69gO,"will duck_master, barton rhodes, and james koppel, and an eider duck all feature in duck tales by 2035",0.93,0.1,2036-01-01T04:59:00,25.00000000000001,0.0
+evt_0059,manifold,syhIR58d0q,assetz mizumi reserve,0.5,0.1,2025-09-03T16:02:00,11.0,0.0
+evt_0060,manifold,2nnl8gscQA,macron leads eu before 2040,0.13,0.1,2039-12-31T23:59:00,43.70870991391725,0.0
+evt_0061,manifold,RUd8OIQAZt,bots trade in this market,0.24,0.1,2025-09-02T14:52:20.403000,915.8973470165294,0.0
+evt_0062,manifold,htEh999Pl2,bots trade in this market,0.13,0.1,2025-09-02T14:34:57.283000,915.8973470165294,0.0
+evt_0063,manifold,6sys00zCL5,bots trade in this market,0.82,0.1,2025-09-02T14:33:23.352000,915.8973470165294,0.0
+evt_0064,manifold,66qh8Ohdu2,bots trade in this market,0.57,0.1,2025-09-02T14:32:22.718000,915.8973470165294,0.0
+evt_0065,manifold,RINn9PNc0C,bots trade in this market,0.38,0.1,2025-09-02T14:30:25.904000,915.8973470165294,0.0
+evt_0066,manifold,Z9Z6PNUhR9,bots trade in this market,0.57,0.1,2025-09-02T14:27:07.237000,915.8973470165304,0.0
+evt_0067,manifold,uNNlOyLspc,of the following ai models be released before halloween 2025 is selected,0.21,0.1,2025-10-30T23:59:00,87.0,0.0
+evt_0068,manifold,LUghQnCOC6,my friend do his magic trick right,0.39,0.1,2025-09-02T13:38:42.824000,502.0,0.0
+evt_0069,manifold,9AztqZ6R2h,"if ey loses his bet about ufos not having a worldview-shattering origin, what are the reasons why? [independent mc]",0.03,0.1,2029-01-02T02:33:00,912.0,0.0
+evt_0070,manifold,ZcchtNcnNN,world prop bets,0.15,0.3,2099-09-02T20:38:00,62359.77104480386,0.0
+evt_0071,manifold,8c0gO86Z2y,wen stake monthly bonus (september 2025),0.38,0.1,2025-10-01T00:59:00,360.9299181046012,0.0
+evt_0072,manifold,gZI2LEntgl,one of week 1 is nfl games will have the rarest score is selected,0.19,0.1,2025-09-09T04:00:00,5.000000000000179,0.0
+evt_0073,manifold,nScS6Nt2q6,canada is population declines in 2025,0.57,0.1,2025-12-31T23:59:00,346.9361743676629,0.0
+evt_0074,manifold,lh9pEIsEd2,roulette,0.87,0.1,2025-09-04T04:59:00,248.0,0.0
+evt_0075,manifold,59RQLI9SOE,how long do you plan to stay on manifold,0.5,0.1,2025-09-04T16:52:23.099057,0.0,0.0
+evt_0076,manifold,Ad6EQy2cd0,"marian grozavu and bianca dan exit together after insula iubirii finale on september 3, 2025",0.18,0.1,2025-09-03T00:59:00,126.0,0.0
+evt_0077,manifold,dSSIO298tp,will i win this bet on my friend is 7-day workout streak? (see description),0.89,0.1,2025-09-09T11:31:00,204.54159202141236,0.0
+evt_0078,manifold,8AZlus00gh,did russian gps jamming delay ursula von der leyen is arrival in plovdiv by an hour,0.64,0.1,2025-12-31T22:00:00,111.09815989597348,0.0
+evt_0079,manifold,z2SN8Oupst,ben l successfully set up his mac happens,0.82,0.1,2025-12-31T10:41:00,1225.5633233936014,0.0
+evt_0080,manifold,Ag2P2dUZUE,how many games will the denver broncos win in the 2025 nfl regular season,0.07,0.1,2026-01-31T23:59:00,20.0,0.0
+evt_0081,manifold,puLhRSAn9h,"🏈 seattle seahawks : san francisco 49ers (september 7, 2025)",0.7,0.1,2025-09-07T21:05:00,52.7359827410728,0.0
+evt_0082,manifold,sLC90zOPA2,how many games will the dallas cowboys win in the 2025 nfl regular season,0.04,0.1,2026-01-31T23:59:00,20.0,0.0
+evt_0083,manifold,clNcNcAsAZ,3i/atlas confirmed as techno signature,0.9,0.1,2027-10-31T08:25:00,616.5106317680142,0.0
+evt_0084,manifold,ntDA4Q7BaY,"""how training-gamers might function (and win)"" make the top fifty posts in lesswrong is 2025 annual review",0.34,0.1,2027-02-01T00:00:00,21.999999999999545,0.0
+evt_0085,manifold,ndCpQzhgqR,2028 us vice presidential election winner,0.07,0.1,2028-11-05T23:59:00,231.0,0.0
+evt_0086,manifold,9n6C9gqhtE,trump is announcement on september 2nd be stupid,0.96,0.12871190496652943,2025-09-02T21:28:57.455000,4290.396832217648,0.0
+evt_0087,manifold,C9EqgZlULC,will be the best meme posted in #memefold in september 2025 according to manifold is selected,0.16,0.1,2025-10-01T00:59:00,50.0,0.0
+evt_0088,manifold,nqN8dCpLgO,trump is tuesday announcement related to his health,0.71,0.1,2025-09-02T21:11:02.532000,1391.3264741223588,0.0
+evt_0089,manifold,SU2RIupPcs,"cureis v. epic case results in at least two successful antitrust claims against epic by december 15, 2025",0.47,0.1,2026-12-15T23:59:00,52.44424710907714,0.0
+evt_0090,manifold,qAcR9Ls2hU,[short fuse] what will be trump is announcement tomorrow be about,0.02,0.2810711642412963,2025-09-02T15:24:32.062000,9369.038808043211,0.0
+evt_0091,manifold,UUdRNZlNCO,[short fuse] what will be trump is announcement tomorrow be about,0.64,0.1,2025-09-02T04:53:07.803000,10.0,0.0
+evt_0092,manifold,CdLzu8uhyc,"will my metagame ticket sell for at least m$100,000? [auction in comments]",0.37,0.1,2025-10-02T04:18:00,278.2224499117318,0.0
+evt_0093,manifold,zCuUUgzuzl,i complete a track before end of september 2025,0.32,0.1,2025-10-01T00:59:00,53.51370656271444,0.0
+evt_0094,manifold,QZcPC9IzU5,is trump dead,0.14,0.1,2025-09-02T21:53:49.162000,895.98743710662,0.0
+evt_0095,manifold,nEAlc6Zh2l,of these men is best in bed is selected,0.5,0.1,2025-09-04T16:52:23.100056,0.0,0.0
+evt_0096,manifold,Ry52S828yq,the market in the description reach 50 traders,0.23,0.1,2025-09-09T02:20:00,1274.9539773184729,0.0
+evt_0097,manifold,IP6czzPuIO,daily coinflip,0.85,0.1,2025-09-03T01:00:00,24.14227224584636,0.0
+evt_0098,manifold,2UhQCC8sPh,win masters season 29 happens,0.98,0.1,2025-10-02T01:59:00,1393.61154805615,0.0
+evt_0099,manifold,pUSztN9O6O,deathlist gets eighth hit in 2025,0.63,0.1,2026-01-01T04:59:00,86.48850367924155,0.0
+evt_0100,manifold,z9PCQn6Qt0,"on the saffir-simpson hurricane wind scale, to what levels will the 2026 atlantic season storms reach",0.5,0.1,2026-11-30T23:59:00,0.0,0.0
+evt_0101,manifold,ln2cEN9udn,when do i find a tech job,0.5,0.1,2031-07-01T14:28:00,0.0,0.0
+evt_0102,manifold,OqA9nEd8gO,man beats machine in metr hackathon on september 6,0.4,0.1,2025-09-08T00:59:00,582.0,0.0
+evt_0103,manifold,shZP0ynS2P,"synthetic gloves reach 65% of the surgical gloves market share by december 31, 2025",0.87,0.1,2025-12-31T23:59:00,11.0,0.0
+evt_0104,manifold,sLNRdNypny,the trump administration militarize baltimore before the 2026 midterms,0.54,0.1,2026-11-03T23:59:00,496.0,0.0
+evt_0105,manifold,ZL9su5pgZU,"who picks better blast open fall 2025 finals fantasy team, me or ai",0.91,0.1,2025-09-08T00:59:00,54.0,0.0
+evt_0106,manifold,5SSSPzh9gE,team will win the neurips 2025 code golf championship is selected,0.15,0.1,2025-12-05T23:59:00,350.0,0.0
+evt_0107,manifold,uRIA0sSPEQ,2025 us open - women’s singles winner,0.87,0.1,2025-09-15T00:59:00,65.0,0.0
+evt_0108,manifold,Q2cyELL8Uh,how many successful spacex launches in october 2025 utc,0.77,0.1,2025-09-30T23:59:00,607.0,0.0
+evt_0109,manifold,UAAguOEZEs,spacex will do orbital refilling several times in 2026 with starship v3,0.26,0.1,2026-12-31T23:59:00,138.74771815703065,0.0
+evt_0110,manifold,ROg8LI2ZOt,the next uk general election take place happens,0.15,0.1,2028-05-01T23:59:00,769.4660272650768,0.0
+evt_0111,manifold,tsSCC6znlA,bitcoin close price on september 7,0.68,0.1,2025-09-08T07:59:00,269.0,0.0
+evt_0112,manifold,6cQL8QPh5O,goog close above $250 today,0.63,0.3,2025-09-04T20:59:00,139944.2156061406,0.0
+evt_0113,manifold,qI208yg5I9,i pay my debt by eoy 2025,0.27,0.1,2025-12-31T23:59:00,22.0,0.0
+evt_0114,manifold,lzpIILUR2Q,a google model lead metr is task duration chart by eoy,0.2,0.1,2025-12-31T23:59:00,262.0,0.0
+evt_0115,manifold,AyZUQUhUqI,manchester city fails to beat at least one newly promoted team,0.82,0.1,2026-04-25T00:59:00,81.0,0.0
+evt_0116,manifold,OEqSQRzLh2,what percentage of high school students benefit from learning how to factor quadratic equations? (see fine print),0.5,0.1,2025-09-04T16:52:23.102575,0.0,0.0
+evt_0117,manifold,26s5CycOSZ,"terraria 1.4.5 update releases before december 1, 2025",0.87,0.1,2025-11-30T23:59:00,33.0,0.0
+evt_0118,manifold,UIy6y9zzth,🏅2026 uci road racing head-to-head (h2h) cycling markets,0.75,0.1,2026-12-31T23:59:00,10.0,0.0
+evt_0119,manifold,NcyA9cR5sP,2025 greater boston ballots everywhere attendance,0.13,0.1,2025-09-06T23:59:00,10.0,0.0
+evt_0120,manifold,gg9ENEsl9n,manifold improve in september,0.1,0.1,2025-10-01T04:59:00,90.84249099245532,0.0
+evt_0121,manifold,lchZ5UdlAy,how many people will attend our 14th monthly nyc dinner,0.92,0.1,2025-10-10T04:59:00,180.0,0.0
+evt_0122,manifold,yNQtnlC5ps,"newton, ma 2025 acx everywhere attendance",0.5,0.1,2025-09-06T23:59:00,0.0,0.0
+evt_0123,manifold,HsLWpZ2zad,"""trust me bro, just one more rl scale up, this..."" make the top fifty posts in lesswrong is 2025 annual review",0.77,0.1,2027-02-01T00:00:00,11.0,0.0
+evt_0124,manifold,tdz0cUUZIL,anyone confuse oregon governor candidate robert neuman with california is robert newman,0.55,0.1,2026-05-19T23:59:00,11.0,0.0
+evt_0125,manifold,slA0UUOAdQ,the clippers be punished for the kawhi leonard “no-show” endorsement deal,0.35,0.1,2026-09-04T02:17:00,70.0,0.0
+evt_0126,manifold,ZO5APCCZzN,elliot glazer funny,0.5,0.1,2025-09-04T16:52:23.103571,0.0,0.0
+evt_0127,manifold,E8ltP959Iq,dubai have more skyscrapers than new york city in february 2030,0.25,0.1,2030-02-03T23:59:00,61.0,0.0
+evt_0128,manifold,OPEzIyEEdP,bots trade in this market,0.66,0.1,2025-09-03T23:54:12.966000,11.0,0.0
+evt_0129,manifold,ZOuQOzzQSc,bots trade in this market,0.86,0.1,2025-09-03T23:53:35.414000,11.0,0.0
+evt_0130,manifold,NpLqNqu2gy,bots trade in this market,0.5,0.1,2025-09-03T23:55:46.277000,0.0,0.0
+evt_0131,manifold,dR0gUQ08p6,bots trade in this market,0.13,0.1,2025-09-03T23:53:26.246000,11.0,0.0
+evt_0132,manifold,2PCqsgZqP8,bots trade in this market,0.5,0.1,2025-09-03T23:56:17.712000,0.0,0.0
+evt_0133,manifold,O9QuOn8OuP,bots trade in this market,0.17,0.1,2025-09-03T23:51:50.476000,11.0,0.0
+evt_0134,manifold,0Cypg00UPO,bots trade in this market,0.16,0.1,2025-09-03T23:51:48.141000,11.0,0.0
+evt_0135,manifold,Uyl205Pldz,bots trade in this market,0.17,0.1,2025-09-03T23:51:45.788000,11.0,0.0
+evt_0136,manifold,9dCqzQPcIO,bots trade in this market,0.83,0.1,2025-09-03T23:51:43.445000,11.0,0.0
+evt_0137,manifold,6UIlRSQ9qh,bots trade in this market,0.16,0.1,2025-09-03T23:51:41.057000,11.0,0.0
+evt_0138,manifold,EP0Nun8n5t,bots trade in this market,0.65,0.1,2025-09-03T23:51:38.779000,11.0,0.0
+evt_0139,manifold,NlEtOuz2ph,bots trade in this market,0.79,0.1,2025-09-03T23:51:36.188000,11.0,0.0
+evt_0140,manifold,u9ANICLnLP,bots trade in this market,0.57,0.1,2025-09-03T23:49:48.905000,11.0,0.0
+evt_0141,manifold,68ZC5zh9Qy,bots trade in this market,0.39,0.1,2025-09-03T23:48:13.302000,11.0,0.0
+evt_0142,manifold,dqtcIPnCzC,test,0.5,0.1,2025-09-03T23:47:06.156000,0.0,0.0
+evt_0143,manifold,dSAEc0u8hE,test,0.5,0.1,2025-09-03T23:43:25.345000,0.0,0.0
+evt_0144,manifold,2QL0hLNIAd,test,0.5,0.1,2025-09-03T23:42:39.403000,0.0,0.0
+evt_0145,manifold,AcZUInC2qp,test,0.5,0.1,2025-09-03T23:39:53.568000,0.0,0.0
+evt_0146,manifold,LAAqgO0RgI,of the following will advance to tetr.io world championship top 32 is selected,0.09,0.1,2025-09-07T00:00:00,311.66456578140264,0.0
+evt_0147,manifold,hAUAO5pydy,ai pass the turing test by 2030,0.5,0.1,2025-09-03T23:38:33.831000,0.0,0.0
+evt_0148,manifold,NpdE2hZd8I,of the following will advance to tetr.io world championship top 32 is selected,0.5,0.1,2025-09-03T23:39:03.682000,0.0,0.0
+evt_0149,manifold,t5ylO2yuR2,be true of the uk government october 2025 budget happens,0.37,0.1,2025-11-26T23:59:00,359.74685927665485,0.0
+evt_0150,manifold,Ocuu2EylZ0,eric adams gets position in trump admin if he drops out,0.95,0.1,2025-12-31T23:59:00,428.0,0.0
+evt_0151,manifold,z2QccZAg86,what type of candidate will win the 2028 democratic presidential nomination,0.71,0.1,2028-09-01T23:59:00,202.3595681153807,0.0
+evt_0152,manifold,gSgqOOtc2N,china is nominal gdp per capita reaches 20% of us is in which year,0.54,0.1,2050-12-31T23:59:00,36.0,0.0
+evt_0153,manifold,29ZLqSAEzq,federal reserve interest rate decision in december,0.27,0.1119331934606119,2025-12-10T19:00:00,3731.106448687063,0.0
+evt_0154,manifold,zU58gN5NuQ,pj is ringtone goes off in the meeting,0.23,0.1,2025-09-04T00:12:37.742000,76.0,0.0
+evt_0155,manifold,g0pqE5hCcg,how many nba teams will forfeit a first-round draft pick in '25-2026 because they circumvented the salary cap,0.91,0.1,2026-09-04T00:59:00,52.0,0.0
+evt_0156,manifold,PBd7xPAh22,"""anthropic is leading researchers acted as mode..."" make the top fifty posts in lesswrong is 2025 annual review",0.07,0.1,2027-02-01T00:00:00,61.0,0.0
+evt_0157,manifold,c8ANdUUE56,who will win serie a 2025-2026,0.06,0.1,2026-07-01T22:59:00,141.0,0.0
+evt_0158,manifold,58yAzzyRZ0,the public know before christmas 2032 that either vladimir putin or xi jinping has received an organ transplant,0.96,0.1,2032-12-24T23:59:00,361.0,0.0
+evt_0159,manifold,88IyIIPzZh,[long bet 121 prediction clone(ish)] by 2103 people can live where they like in the world if they obey local laws,0.23,0.1,2102-12-31T23:59:00,81.0,0.0
+evt_0160,manifold,ClspEAcIhC,nvidia allowed to sell b30a to china by 2027,0.28,0.1,2026-12-31T23:59:00,56.0,0.0
+evt_0161,manifold,EsZCdEupzP,the trump administration militarize chicago before the 2026 midterms,0.38,0.1,2026-11-03T23:59:00,1206.518263241475,0.0
+evt_0162,manifold,zZAtUIhRIE,the trump administration militarize new york city before the 2026 midterms,0.6,0.1,2026-11-03T23:59:00,657.2538057620623,0.0
+evt_0163,manifold,NUqhnyPIzS,the trump administration militarize los angeles again before the 2026 midterms,0.96,0.1,2026-11-03T23:59:00,221.0,0.0
+evt_0164,manifold,QREUS9dR5p,the indie mmo project: gorgon leave early access in 2025,0.28,0.1,2026-01-01T04:59:00,11.0,0.0
+evt_0165,manifold,c6RcqII5z8,win 2025 fide grand swiss happens,0.3,0.1,2025-09-15T23:59:00,694.3611430710441,0.0
+evt_0166,manifold,RAPs665NIZ,bots trade in this market,0.58,0.1,2025-09-03T19:18:16.679000,11.0,0.0
+evt_0167,manifold,UQZUgZAQts,test,0.5,0.1,2025-09-03T19:15:27.970000,0.0,0.0
+evt_0168,manifold,NNd5tSzCpS,test,0.5,0.1,2025-09-03T19:14:10.766000,0.0,0.0
+evt_0169,manifold,A88qUchUyc,test,0.5,0.1,2025-09-03T19:12:49.940000,0.0,0.0
+evt_0170,manifold,Q58A595hLq,the folded surviving player count reach 4 happens,0.79,0.1,2025-09-05T01:00:00,170.0,0.0
+evt_0171,manifold,QpA2dcRQg9,drop out of the nyc mayoral race before election day happens,0.46,0.1,2025-11-03T23:59:00,674.3232460430298,0.0
+evt_0172,manifold,COl5Lgg2PQ,we see a significant decline in the value of the dollar during president donald trump is term in office,0.75,0.1,2025-10-03T00:59:00,116.0,0.0
+evt_0173,manifold,0E6QhgCUg8,"""the scheme"" gripping",0.5,0.1,2025-09-11T04:59:00,0.0,0.0
+evt_0174,manifold,NA9zyntqnU,be the 2026 democratic candidate for ny-12 happens,0.5,0.1,2026-07-01T23:59:00,0.0,0.0
+evt_0175,manifold,RgE525U6IA,distance of first made field goal in 2025 nfl season? (see description),0.79,0.1,2025-09-05T01:20:00,11.0,0.0
+evt_0176,manifold,59qd89RNgP,i beat @retr0id to doing a one arm chinup,0.63,0.1,2026-09-11T16:59:00,42.0,0.0
+evt_0177,manifold,L8IgnUAL8R,top spotify artist in 2025,0.26,0.1,2025-12-31T23:59:00,1692.6156314471534,0.0
+evt_0178,manifold,6NshqcOgdu,@mattyb see the taliban by the end of 2025,0.52,0.1,2025-12-31T23:59:00,53.20758695246498,0.0
+evt_0179,manifold,UCUlSl8EEh,goog close above $230 today,0.42,0.3,2025-09-03T20:59:00,79102.27693509572,0.0
+evt_0180,manifold,Cd0yQyNczP,比特币会在2025年北京时间12月1日超过130000美元吗,0.17,0.1,2025-12-01T23:59:00,11.0,0.0
+evt_0181,manifold,rarcxjGp47,"""your llm-assisted scientific breakthrough pro..."" make the top fifty posts in lesswrong is 2025 annual review",0.82,0.1,2027-02-01T00:00:00,11.0,0.0
+evt_0182,manifold,qRznQRgst5,we finally pull ourselves together and avoid being wiped out by ai,0.55,0.1,2026-09-03T14:31:00,226.11990189326085,0.0
+evt_0183,manifold,RltCs5sCIc,this market be at or above 50% at time of close (october 3rd),0.31,0.1,2025-10-04T00:59:00,16.0,0.0
+evt_0184,manifold,ElSLRhzqyR,us recession in 2026,0.93,0.19585153648259115,2026-12-31T23:59:00,6528.384549419706,0.0
+evt_0185,manifold,N9z2OuCh0g,"xiaomi delivers 350,000+ evs in 2025",0.23,0.1,2025-12-31T23:59:00,195.73020440525096,0.0
+evt_0186,manifold,S2uuSdQLh9,major disruption in druzhba pipeline before 2027,0.97,0.1,2026-12-31T23:59:00,25.133895762665716,0.0
+evt_0187,manifold,p68ncg025c,hurricane kiko make landfall in hawaii as at least a tropical storm,0.61,0.1,2025-09-07T13:29:00,1650.3000924145672,0.0
+evt_0188,manifold,nN9lSyytgs,test (don not make bet),0.25,0.1,2025-09-04T13:10:00,14.0,0.0
+evt_0189,manifold,CZp52czdQL,largest company end of 2026,0.57,0.1,2026-12-31T23:59:00,1879.3456567004328,0.0
+evt_0190,manifold,QS9zCtssc8,angela rayner be deputy prime minister of the uk on january 1st 2026,0.45,0.1,2026-01-01T00:00:00,57.18693868375926,0.0
+evt_0191,manifold,PE2I9UcluR,150 y/o by eoc,0.45,0.1,2099-12-31T23:59:00,482.44548566977227,0.0
+evt_0192,manifold,lp2E6N8ssn,legal australian prediction market before 2028,0.45,0.1,2027-12-31T23:59:00,489.0,0.0
+evt_0193,manifold,ERgNyl9Edy,coreweave modifies core scientific acquisition terms before shareholder vote,0.2,0.1,2025-12-31T11:14:00,61.0,0.0
+evt_0194,manifold,tEOuS25nsy,dod renamed department of war in 2025,0.04,0.1,2026-01-01T07:59:00,1304.4096844307055,0.0
+evt_0195,manifold,hELZNq0n8L,google is antitrust ruling appealed to supreme court by end of september,0.36,0.1,2025-10-01T00:59:00,522.0,0.0
+evt_0196,manifold,9l8s96yQC2,trump terribly ill by october,0.33,0.1,2025-10-03T00:59:00,2519.745582217144,0.0
+evt_0197,manifold,ZE8uuzEU8h,"avengers: doomsday v dune: messiah! which one will ""blink""? both are currently dated dec 18, 2026 - release date in usa",0.68,0.1,2026-12-18T23:59:00,64.99999999999999,0.0
+evt_0198,manifold,OAEl8dEdhR,a portrait of xi jinping hang on the tiananmen gatehouse before his death,0.52,0.1,2040-12-31T15:59:00,138.16403348401607,0.0
+evt_0199,manifold,IIOdAA8E26,"avengers: doomsday v dune: messiah! which one will ""blink""? both are currently dated dec 18, 2026 - release date in usa",0.03,0.1,2025-09-03T08:30:56.092000,15.0,0.0
+evt_0200,polymarket,57340,"how many more tweets will be on the @donaldjtrumpjr account by february 1, 2021",0.82,0.30000000377999997,2025-09-04T16:52:23.107576,55234.39262,5.4e-05
+evt_0201,polymarket,61316,"how many more tweets will be on the @elonmusk account on february 3, 2021",0.93,0.30000001148,2025-09-04T16:52:23.107576,125592.851812,0.000164
+evt_0202,polymarket,61320,novak djokovic win the australian open,0.29,0.30000000385,2025-09-04T16:52:23.107576,74886.532708,5.5e-05
+evt_0203,polymarket,61325,"the tokyo summer olympics be cancelled or postponed by may 1, 2021",0.22,0.30000002002,2025-09-04T16:52:23.107576,77972.692971,0.000286
+evt_0204,polymarket,61328,"eth be above $1500 on february 3rd, 2021",0.99,0.30000052388,2025-09-04T16:52:23.107576,685915.482763,0.007484
+evt_0205,polymarket,61331,there be enough signatures for a vote on the recall of gov. newsom by march 17,0.27,0.30000001533,2025-09-04T16:52:23.107576,343285.869787,0.000219
+evt_0206,polymarket,63777,robinhood allow buying of $gme on february 2nd,0.11,0.30003982874,2025-09-04T16:52:23.107576,123975.28609,0.568982
+evt_0207,polymarket,64199,"how many subscribers will /r/wallstreetbets have on february 7, 2021",0.52,0.30000000329,2025-09-04T16:52:23.107576,402268.35531,4.7e-05
+evt_0208,polymarket,64555,the warriors or the suns win their january 28th matchup,0.49,0.30000000623,2025-09-04T16:52:23.107576,71199.595487,8.9e-05
+evt_0209,polymarket,65931,dogecoin be above $.069 on february 2nd,0.86,0.30000000588,2025-09-04T16:52:23.107576,82253.378512,8.4e-05
+evt_0210,polymarket,66634,the mavericks or the jazz win their january 29th matchup,0.83,0.22489768005999997,2025-09-04T16:52:23.107576,7496.589123,9.1e-05
+evt_0211,polymarket,67966,the lakers or the celtics win their january 30th matchup,0.87,0.30000000903,2025-09-04T16:52:23.108576,23929.543407,0.000129
+evt_0212,polymarket,68069,link be above $30 on february 10th,0.21,0.30000001281,2025-09-04T16:52:23.108576,118521.274469,0.000183
+evt_0213,polymarket,68799,the trail blazers or the bucks win their february 1st matchup,0.91,0.30000000742,2025-09-04T16:52:23.108576,13828.555014,0.000106
+evt_0214,polymarket,70321,the warriors or the celtics win their february 2nd matchup,0.67,0.30000000602,2025-09-04T16:52:23.108576,17507.410224,8.6e-05
+evt_0215,polymarket,71914,"eth be above $2000 on march 1st, 2021",0.19,0.30143356668,2025-09-04T16:52:23.108576,747989.597477,20.479524
+evt_0216,polymarket,72036,the suns or the pelicans win their february 3rd matchup,0.8,0.30000712152,2025-09-04T16:52:23.108576,62744.514785,0.101736
+evt_0217,polymarket,72118,"how many more tweets will be on the @mcuban account on february 10, 2021",0.3,0.30112335104,2025-09-04T16:52:23.108576,52378.583164,16.047872
+evt_0218,polymarket,75252,the celtics or the clippers win their february 5th matchup,0.06,0.30000000637,2025-09-04T16:52:23.108576,11360.471816,9.1e-05
+evt_0219,polymarket,75266,"johnson and johnson is covid-19 vaccine receive fda approval or emergency use authorization (eua) by march 15, 2021",0.31,0.20490691917999998,2025-09-04T16:52:23.108576,6830.230448,8.2e-05
+evt_0220,polymarket,77051,"hashmasks be the highest volume nft category by 7-day volume on february 25, 2021",0.08,0.30000000846999997,2025-09-04T16:52:23.108576,125428.051875,0.000121
+evt_0221,polymarket,77150,the grizzlies or the pelicans win their february 6th matchup,0.9,0.30000000224,2025-09-04T16:52:23.108576,13721.726495,3.2e-05
+evt_0222,polymarket,77167,the final score points spread be for super bowl 55 happens,0.81,0.30000000413,2025-09-04T16:52:23.108576,62551.750712,5.9e-05
+evt_0223,polymarket,78407,be the mvp of super bowl 55 happens,0.34,0.30000000294,2025-09-04T16:52:23.108576,29082.22924,4.2e-05
+evt_0224,polymarket,78435,there be over 56 points scored in super bowl 55,0.2,0.30000000846999997,2025-09-04T16:52:23.108576,53260.539154,0.000121
+evt_0225,polymarket,79704,the average ethereum gas price be below 165 gwei on february 16,0.95,0.30007003864,2025-09-04T16:52:23.108576,94610.612709,1.000552
+evt_0226,polymarket,79730,"dogecoin be above $0.10 on february 15, 2021",0.76,0.30023743929999996,2025-09-04T16:52:23.108576,63539.97497,3.39199
+evt_0227,polymarket,79733,"apple, amazon, or twitter announce a bitcoin purchase before april 1, 2021",0.75,0.30003659704999996,2025-09-04T16:52:23.108576,198842.162042,0.522815
+evt_0228,polymarket,79815,the rockets or the hornets win their february 8th matchup,0.32,0.30000000706999996,2025-09-04T16:52:23.108576,38566.402474,0.000101
+evt_0229,polymarket,81081,the celtics or the jazz win their february 9th matchup,0.01,0.3000000077,2025-09-04T16:52:23.108576,17451.73606,0.00011
+evt_0230,polymarket,81086,the hawks or the mavericks win their february 10th matchup,0.98,0.30000000679,2025-09-04T16:52:23.108576,32902.353713,9.7e-05
+evt_0231,polymarket,81091,the bucks or the suns win their february 10th matchup,0.05,0.30000000287,2025-09-04T16:52:23.108576,35239.947233,4.1e-05
+evt_0232,polymarket,82449,"how many more tweets will be on the @mcuban account on february 17, 2021",0.04,0.30000000203,2025-09-04T16:52:23.108576,29948.693858,2.9e-05
+evt_0233,polymarket,82521,the heat or the rockets win their february 11th matchup,0.35,0.30000000987,2025-09-04T16:52:23.108576,15095.073126,0.000141
+evt_0234,polymarket,82523,the 76ers or the trail blazers win their february 11th matchup,0.19,0.30000302428,2025-09-04T16:52:23.109575,32892.604668,0.043204
+evt_0235,polymarket,83533,the pelicans or the mavericks win their february 12th matchup,0.48,0.29384520179,2025-09-04T16:52:23.109575,9794.839838,9.5e-05
+evt_0236,polymarket,83537,the grizzlies or the lakers win their february 12th matchup,0.07,0.30000000783999997,2025-09-04T16:52:23.109575,23199.067496,0.000112
+evt_0237,polymarket,84946,the jazz or the bucks win their february 12th matchup,0.08,0.23917802468000002,2025-09-04T16:52:23.109575,7972.60065,7.4e-05
+evt_0238,polymarket,85120,the nets or the warriors win their february 13th matchup,0.47,0.3000000077,2025-09-04T16:52:23.109575,15499.621118,0.00011
+evt_0239,polymarket,85124,the 76ers or the suns win their february 13th matchup,0.36,0.30000000728,2025-09-04T16:52:23.109575,11224.229738,0.000104
+evt_0240,polymarket,86505,the celtics or the wizards win their february 14th matchup,0.1,0.16065124345999998,2025-09-04T16:52:23.109575,5355.041206,0.000104
+evt_0241,polymarket,86514,the lakers or the nuggets win their february 14th matchup,0.67,0.30000000111999997,2025-09-04T16:52:23.109575,18059.857982,1.6e-05
+evt_0242,polymarket,88475,the jazz or the 76ers win their february 15h matchup,0.96,0.30000000098,2025-09-04T16:52:23.109575,20706.158187,1.4e-05
+evt_0243,polymarket,88505,the rockets or the wizards win their february 15th matchup,0.83,0.30000000063,2025-09-04T16:52:23.109575,24880.643268,9e-06
+evt_0244,polymarket,88544,the raptors or the bucks win their february 16th matchup,0.25,0.30000000735,2025-09-04T16:52:23.109575,20502.465428,0.000105
+evt_0245,polymarket,88546,"the price of unisocks be above $100,000 on february 28, 2021",0.77,0.30000000916999997,2025-09-04T16:52:23.109575,158173.608744,0.000131
+evt_0246,polymarket,88549,the nets or the suns win their february 16th matchup,0.57,0.30000000959,2025-09-04T16:52:23.109575,17497.597774,0.000137
+evt_0247,polymarket,89627,the heat or the warriors win their february 17th matchup,0.12,0.30000495075,2025-09-04T16:52:23.109575,19566.177481,0.070725
+evt_0248,polymarket,89630,the jazz or the clippers win their february 17th matchup,0.01,0.30000000735,2025-09-04T16:52:23.109575,13864.553506,0.000105
+evt_0249,polymarket,90402,"bitcoin ($btc) be above $55k on february 24, 2021",0.16,0.30000001547,2025-09-04T16:52:23.109575,437131.257879,0.000221
+evt_0250,polymarket,90419,the federal minimum wage be $9.50 per hour or higher by april 1,0.33,0.29919558032,2025-09-04T16:52:23.109575,7219.525936,1180.140032
+evt_0251,polymarket,90486,the raptors or the bucks win their february 18th matchup,0.46,0.30000000595,2025-09-04T16:52:23.109575,11270.247792,8.5e-05
+evt_0252,polymarket,90594,the nets or the lakers win their february 18th matchup,0.61,0.30006106232999996,2025-09-04T16:52:23.109575,15861.422653,0.872319
+evt_0253,polymarket,90602,"the hawks or the celtics win their february 17, 2021 matchup",0.78,0.18510986788,2025-09-04T16:52:23.109575,6170.328703,9.7e-05
+evt_0254,polymarket,91340,"beeple is ""everydays: the first 5000 days"" sell for at auction happens",0.19,0.37459863222,2025-09-04T16:52:23.109575,12685.626991,1065.694746
+evt_0255,polymarket,91433,the jazz or the clippers win their february 19th matchup,0.5,0.1,2025-09-04T16:52:23.109575,0.0,0.0
+evt_0256,polymarket,91437,the mavericks or the rockets win their february 19th matchup,0.33,0.10092363745999999,2025-09-04T16:52:23.109575,2897.524568,199.970006
+evt_0257,polymarket,91490,"how many more tweets will be on the @souljaboy account on february 25, 2021",0.77,0.30000000196,2025-09-04T16:52:23.110575,77251.064769,2.8e-05
+evt_0258,polymarket,91600,"new government stimulus checks by march 15, 2021",0.61,0.41814198242,2025-09-04T16:52:23.110575,57127.281602,1687.742606
+evt_0259,polymarket,92505,the heat or the lakers win their february 20th matchup,0.32,0.30000000854,2025-09-04T16:52:23.110575,18717.49513,0.000122
+evt_0260,polymarket,92508,the suns or the pelicans win their february 19th matchup,0.96,0.30000000959,2025-09-04T16:52:23.110575,13962.338928,0.000137
+evt_0261,polymarket,95111,"eip-1559 be implemented by july 31, 2021",0.77,0.3388212048,2025-09-04T16:52:23.110575,315540.621002,554.58864
+evt_0262,polymarket,95135,the suns or the blazers win their february 22nd matchup,0.33,0.16351399090000002,2025-09-04T16:52:23.110575,5450.466158,8.8e-05
+evt_0263,polymarket,95136,the bulls or the rockets win their february 22nd matchup,0.13,0.16487097653,2025-09-04T16:52:23.110575,4329.030927,500.000696
+evt_0264,polymarket,95180,"joe biden is approval rating be 54% or higher on march 15, 2021",0.78,0.30009358279,2025-09-04T16:52:23.110575,385951.909756,1.336897
+evt_0265,polymarket,95230,win ufc 259: blachowicz vs. adesanya happens,0.65,0.30007000175,2025-09-04T16:52:23.110575,12732.599817,1.000025
+evt_0266,polymarket,96122,the celtics or the mavericks win their february 23rd matchup,0.57,0.30000000126,2025-09-04T16:52:23.110575,16504.041864,1.8e-05
+evt_0267,polymarket,96126,the trail blazers or the nuggets win their february 23rd matchup,0.75,0.30000000616,2025-09-04T16:52:23.110575,13713.195394,8.8e-05
+evt_0268,polymarket,97181,"bitcoin ($btc) be above $55k on march 15, 2021",0.2,0.30000002331,2025-09-04T16:52:23.110575,554530.927652,0.000333
+evt_0269,polymarket,98014,"joe biden be president of the usa on april 30, 2021",0.37,0.31255561034,2025-09-04T16:52:23.110575,1185468.663916,179.365862
+evt_0270,polymarket,98033,"eth be above $2000 on april 1st, 2021",0.48,0.30000008806,2025-09-04T16:52:23.110575,200394.992845,0.001258
+evt_0271,polymarket,98079,"how many more tweets will be on the @whcos account on march 4, 2021",0.22,0.45497548310999997,2025-09-04T16:52:23.110575,21581.530071,2213.935473
+evt_0272,polymarket,98109,"beeple is ""everydays: the first 5000 days"" sell for more than $10 million in its christie is auction",0.42,0.30000000616,2025-09-04T16:52:23.110575,38745.316636,8.8e-05
+evt_0273,polymarket,98626,"there be more than 120 million confirmed covid-19 cases globally by april 1, 2021",0.95,0.32410213344,2025-09-04T16:52:23.110575,12169.861078,344.316192
+evt_0274,polymarket,98633,"will clubhouse officially announce they’ve been acquired before june 1st, 2021?",0.46,0.30000001252999997,2025-09-04T16:52:23.110575,19761.595357,0.000179
+evt_0275,polymarket,98685,"eth be above $1500 on march 7th, 2021",0.79,0.30011744796,2025-09-04T16:52:23.110575,451637.387898,1.677828
+evt_0276,polymarket,100211,"any nba topshot sell for more than $300,000 by march 20, 2021",0.75,0.30000001169,2025-09-04T16:52:23.110575,39493.414246,0.000167
+evt_0277,polymarket,100252,"400 million doses of a covid-19 vaccine have been administered globally by march 25, 2021",0.36,0.36986000693,2025-09-04T16:52:23.110575,16547.010887,998.000099
+evt_0278,polymarket,100582,how many people will have initiated covid-19 vaccination by biden’s 100th day in office,0.99,0.30000000167999996,2025-09-04T16:52:23.110575,35311.612757,2.4e-05
+evt_0279,polymarket,100822,"donald trump be president of the usa on may 31, 2021",0.75,0.30433847561,2025-09-04T16:52:23.110575,154052.000536,61.978223
+evt_0280,polymarket,100862,"how many more tweets will be on the @whcos account on march 12, 2021",0.4,0.40409298018,2025-09-04T16:52:23.111575,16535.68025,1487.042574
+evt_0281,polymarket,100873,"andrew cuomo be governor of new york on june 1, 2021",0.32,0.30028827659,2025-09-04T16:52:23.111575,264256.923758,4.118237
+evt_0282,polymarket,100903,"donald trump file to run for president before june 1, 2021",0.76,0.43270885198,2025-09-04T16:52:23.111575,8290.626081,2628.429565
+evt_0283,polymarket,101490,"uniswap v3 launch before april 30, 2021",0.15,0.40034768695,2025-09-04T16:52:23.111575,57894.963603,1433.538385
+evt_0284,polymarket,101532,"any of superrare, zora, foundation, opensea, or niftygateway have a live token by april 30th, 2021",0.83,0.30000001001,2025-09-04T16:52:23.111575,38035.396544,0.000143
+evt_0285,polymarket,101786,"bitcoin ($btc) be above $55k on april 1, 2021",0.83,0.30265276893,2025-09-04T16:52:23.111575,787378.95026,37.896699
+evt_0286,polymarket,101793,"eth be above $1750 on march 22nd, 2021",0.51,0.30700311962,2025-09-04T16:52:23.111575,354495.504639,100.044566
+evt_0287,polymarket,101817,the average ethereum gas price be below 130 gwei on march 20,0.23,0.34586004913,2025-09-04T16:52:23.111575,22745.071009,655.143559
+evt_0288,polymarket,101835,how many yea votes in the house for the american rescue plan,0.21,0.30000000329,2025-09-04T16:52:23.111575,12273.011142,4.7e-05
+evt_0289,polymarket,101854,any knicks game have greater than 20% attendance before the nba season ends,0.35,0.30000001022,2025-09-04T16:52:23.111575,17739.107308,0.000146
+evt_0290,polymarket,101857,"150 million people have received a dose of an approved covid-19 vaccine in the us by may 1, 2021",0.05,0.30734335791,2025-09-04T16:52:23.111575,2075247.199489,104.905113
+evt_0291,polymarket,101862,"north dakota have the most covid-19 cases per 100k residents on may 15, 2021",0.79,0.447910861,2025-09-04T16:52:23.112078,477913.257305,2113.0123
+evt_0292,polymarket,102087,"beeple is ""everydays: the first 5000 days"" sell for more than $20 million in its christie is auction",0.16,0.32522567901,2025-09-04T16:52:23.112078,36892.531583,360.366843
+evt_0293,polymarket,102105,"harriet tubman appear on the face of the $20 bill by july 1, 2021",0.69,0.24687023118,2025-09-04T16:52:23.112078,5711.07335,1079.114724
+evt_0294,polymarket,102108,will donald trump be federally charged by june 1st?,0.17,0.26352850526,2025-09-04T16:52:23.112078,7327.456769,624.354317
+evt_0295,polymarket,102122,"texas, florida, or california have the highest 7-day daily average of covid-19 cases on april 15, 2021",0.91,0.30576538787999996,2025-09-04T16:52:23.112078,13742.127656,82.362684
+evt_0296,polymarket,102169,"daily atmospheric co2 be above 418 ppm on march 22, 2021",0.52,0.30487706429,2025-09-04T16:52:23.112078,195828.003379,69.672347
+evt_0297,polymarket,102455,"jeff bezos or elon musk have a higher net worth on april 25, 2021",0.8,0.36942068293999997,2025-09-04T16:52:23.112078,47299.608873,991.724042
+evt_0298,polymarket,102792,"texas reinstate a mask mandate by april 11, 2021",0.56,0.13587889817,2025-09-04T16:52:23.112078,2044.735221,1064.812022
+evt_0299,polymarket,103105,box office sales be higher than $200 million in the first quarter of 2021,0.57,0.36993023309999995,2025-09-04T16:52:23.112078,19954.903348,999.00333
+evt_0300,polymarket,12,joe biden get coronavirus before the election,0.44,0.3,2025-09-04T16:52:23.112078,32257.445115,0.0
+evt_0301,polymarket,17,"airbnb begin publicly trading before jan 1, 2021",0.94,0.3,2025-09-04T16:52:23.112078,89665.252158,0.0
+evt_0302,polymarket,18,"a new supreme court justice be confirmed before nov 3rd, 2020",0.14,0.3,2025-09-04T16:52:23.112078,43279.456005,0.0
+evt_0303,polymarket,19,"kim kardashian and kanye west divorce before jan 1, 2021",0.23,0.30001257557,2025-09-04T16:52:23.112078,22067.475119,0.179651
+evt_0304,polymarket,20,"coinbase begin publicly trading before jan 1, 2021",0.14,0.30002572506999997,2025-09-04T16:52:23.112078,116803.377183,0.367501
+evt_0305,polymarket,36,"the price of bitcoin be on november 4th, 2020 happens",0.04,0.3,2025-09-04T16:52:23.113083,59755.804763,0.0
+evt_0306,polymarket,40,trump win the 2020 u.s. presidential election,0.98,0.30477982869,2025-09-04T16:52:23.113083,10802601.987023,68.283267
+evt_0307,polymarket,42,there be an emergency use authorization (eua) granted for a covid-19 vaccine prior to nov 3 2020,0.94,0.3,2025-09-04T16:52:23.113083,21881.05833,0.0
+evt_0308,polymarket,43,"the total value locked (tvl) in defi be at the end of 2020, according to defipulse happens",0.17,0.30032212193999996,2025-09-04T16:52:23.113083,46944.579746,4.601742
+evt_0309,polymarket,44,"the usd price of filecoin ($fil) be on november 17th, 2020 happens",0.13,0.31330943887,2025-09-04T16:52:23.113083,69947.098531,190.134841
+evt_0310,polymarket,46,drake release a new studio album before the end of 2020,0.8,0.3,2025-09-04T16:52:23.113083,31841.386373,0.0
+evt_0311,polymarket,47,party will win florida in the 2020 presidential election is selected,0.72,0.3,2025-09-04T16:52:23.113083,243053.252109,0.0
+evt_0312,polymarket,48,how many confirmed coronavirus cases will there be at eoy in the usa,0.08,0.30013562325,2025-09-04T16:52:23.113083,72112.484035,1.937475
+evt_0313,polymarket,56,win the 2020 mlb world series happens,0.28,0.3,2025-09-04T16:52:23.113083,107601.586423,0.0
+evt_0314,polymarket,57,dharma’s phase 1 retroactive uni distribution proposal pass,0.1,0.3,2025-09-04T16:52:23.113083,35661.941003,0.0
+evt_0315,polymarket,59,there be a federal charge filed against hunter biden before 2021,0.13,0.3000092043,2025-09-04T16:52:23.113083,127476.154269,0.13149
+evt_0316,polymarket,63,btc break $15k before 2021,0.38,0.3,2025-09-04T16:52:23.113083,224706.488667,0.0
+evt_0317,polymarket,64,khabib win his ufc 254 fight,0.04,0.3,2025-09-04T16:52:23.113083,17497.115264,0.0
+evt_0318,polymarket,65,538 outperform the economist in forecasting the 2020 presidential election,0.71,0.3,2025-09-04T16:52:23.113083,81312.461764,0.0
+evt_0319,polymarket,66,win the 2020 league of legends world championship happens,0.38,0.3,2025-09-04T16:52:23.113083,84205.451739,0.0
+evt_0320,polymarket,67,party will win pennsylvania in the 2020 presidential election is selected,0.9,0.3,2025-09-04T16:52:23.113083,1421876.344845,0.0
+evt_0321,polymarket,69,party will win texas in the 2020 presidential election is selected,0.34,0.3,2025-09-04T16:52:23.113083,194336.890284,0.0
+evt_0322,polymarket,70,party will win north carolina in the 2020 presidential election is selected,0.67,0.3,2025-09-04T16:52:23.113083,244840.590497,0.0
+evt_0323,polymarket,71,party will win georgia in the 2020 presidential election is selected,0.3,0.3,2025-09-04T16:52:23.113083,1253550.166932,0.0
+evt_0324,polymarket,72,party will win arizona in the 2020 presidential election is selected,0.18,0.30038291826999997,2025-09-04T16:52:23.113083,1506034.746644,5.470261
+evt_0325,polymarket,73,donald trump tweet announcing that he won the election before november 5th 2020,0.72,0.30023071328,2025-09-04T16:52:23.113083,127490.669491,3.295904
+evt_0326,polymarket,74,the associated press publish a tweet calling the 2020 us presidential election before november 6,0.43,0.3,2025-09-04T16:52:23.113083,261432.197705,0.0
+evt_0327,polymarket,75,"the ethereum 2.0 genesis event happen successfully on december 1st, 2020",0.7,0.30055145831999996,2025-09-04T16:52:23.113083,560270.423771,7.877976
+evt_0328,polymarket,76,$btc break $20k before 2021,0.17,0.38194947152,2025-09-04T16:52:23.113083,1467610.681134,1170.706736
+evt_0329,polymarket,77,"donald trump formally concede the 2020 us election before december 1st, 2020",0.7,0.9081653888100001,2025-09-04T16:52:23.114084,454342.990794,8688.076983
+evt_0330,polymarket,78,lamelo ball be the first pick in the 2020 nba draft,0.43,0.3,2025-09-04T16:52:23.114084,143938.782615,0.0
+evt_0331,polymarket,86,kanye west release a new studio album before 2021,0.24,0.3,2025-09-04T16:52:23.114084,54154.420953,0.0
+evt_0332,polymarket,87,donald trump attend joe biden’s inauguration ceremony in person,0.95,0.30383587449,2025-09-04T16:52:23.114084,192840.874875,54.798207
+evt_0333,polymarket,92,airbnb is market cap be at close on its 1st day publicly trading happens,0.08,0.3,2025-09-04T16:52:23.114084,114807.198845,0.0
+evt_0334,polymarket,93,"donald trump be inaugurated for his second term as president of the usa on inauguration day, january 20th, 2021",0.26,0.30304282426,2025-09-04T16:52:23.114084,30207577.413504,43.468918
+evt_0335,polymarket,96,"trump win any of pennsylvania, arizona or georgia",0.8,0.30020617646,2025-09-04T16:52:23.114084,1376323.081579,2.945378
+evt_0336,polymarket,97,any art piece on superrare sell for more than $100k before 2021,0.81,0.30000000392,2025-09-04T16:52:23.114084,44204.852746,5.6e-05
+evt_0337,polymarket,98,uniswap v3 launch before 2021,0.03,0.3,2025-09-04T16:52:23.114084,87371.439296,0.0
+evt_0338,polymarket,99,the seahawks or the rams win their week 10 nfl matchup,0.0,0.3,2025-09-04T16:52:23.114084,140094.576395,0.0
+evt_0339,polymarket,100,indoor dining be prohibited in nyc at any point before 2021,0.93,0.30000000217,2025-09-04T16:52:23.114084,195834.468106,3.1e-05
+evt_0340,polymarket,101,pfizer is covid-19 vaccine be the first to receive fda approval or emergency use authorization (eua),0.64,0.3,2025-09-04T16:52:23.114084,151822.615733,0.0
+evt_0341,polymarket,102,"sushiswap have more tvl than uniswap at any time before november 24th, according to defipulse",0.35,0.3,2025-09-04T16:52:23.114084,139390.060805,0.0
+evt_0342,polymarket,103,$btc break $20k before thanksgiving,0.22,0.3,2025-09-04T16:52:23.114084,457360.180333,0.0
+evt_0343,polymarket,105,liverpool beat leicester city in their matchday 9 game,0.7,0.3,2025-09-04T16:52:23.114084,50163.470657,0.0
+evt_0344,polymarket,107,deiveson figueiredo win his ufc 255 match,0.26,0.3,2025-09-04T16:52:23.114084,69325.229436,0.0
+evt_0345,polymarket,108,the average sale price of the jordan 1 mocha on stockx be on christmas day happens,0.56,0.3,2025-09-04T16:52:23.114084,21681.539389,0.0
+evt_0346,polymarket,109,trump pardon himself in his first term,0.52,0.30695369913,2025-09-04T16:52:23.114084,566518.152363,99.338559
+evt_0347,polymarket,110,which party will win the u.s. senate runoff in georgia? (ossoff - d vs. perdue - r),0.22,0.3,2025-09-04T16:52:23.114084,206128.535439,0.0
+evt_0348,polymarket,111,which party will win the u.s. senate special election in georgia? (loeffler - r vs warnock - d),0.83,0.30317590574,2025-09-04T16:52:23.114084,237532.290807,45.370082
+evt_0349,polymarket,114,coinbase reach #1 in the finance category on the us ios app store before 2021,0.41,0.3,2025-09-04T16:52:23.114084,195420.953091,0.0
+evt_0350,polymarket,115,superbowl 55: kansas city chiefs vs tampa bay buccaneers,0.38,0.30280040887,2025-09-04T16:52:23.114084,649402.092029,40.005841
+evt_0351,polymarket,119,jake paul win his boxing match against nate robinson,0.72,0.3,2025-09-04T16:52:23.114084,22955.070649,0.0
+evt_0352,polymarket,120,mike tyson win his boxing match against roy jones jr,0.28,0.30000000126,2025-09-04T16:52:23.114084,39083.392778,1.8e-05
+evt_0353,polymarket,1499,donald trump join parler before inauguration day,0.38,0.3,2025-09-04T16:52:23.114084,172744.38442,0.0
+evt_0354,polymarket,1500,the average sale price of a ps5 be on stockx on christmas day happens,0.78,0.3,2025-09-04T16:52:23.115082,113361.639986,0.0
+evt_0355,polymarket,1547,"what rating will theneedledrop give drake’s ""certified lover boy""",0.23,0.21316141131999997,2025-09-04T16:52:23.115082,7105.380354,1e-05
+evt_0356,polymarket,3339,floyd mayweather beat logan paul in their boxing exhibition match,0.21,0.30008114092,2025-09-04T16:52:23.115082,101440.222822,1.159156
+evt_0357,polymarket,3971,donald trump pardon julian assange,0.28,0.30000000846999997,2025-09-04T16:52:23.115082,270406.028611,0.000121
+evt_0358,polymarket,5790,playboi carti release a new album before 2021,0.39,0.3,2025-09-04T16:52:23.115082,56571.134485,0.0
+evt_0359,polymarket,7715,donald trump pardon ross ulbricht,0.35,0.3,2025-09-04T16:52:23.115082,77843.512628,0.0
+evt_0360,polymarket,7716,donald trump pardon edward snowden,0.92,0.3,2025-09-04T16:52:23.115082,47949.009134,0.0
+evt_0361,polymarket,7740,any electoral college certificates of vote be formally challenged in congress,0.33,0.3,2025-09-04T16:52:23.115082,265340.926545,0.0
+evt_0362,polymarket,7747,party will control the senate is selected,0.36,0.30043846082,2025-09-04T16:52:23.115082,304097.469926,6.263726
+evt_0363,polymarket,8938,"eth be above $1,500 on january 27th",0.88,0.30000000476,2025-09-04T16:52:23.115082,759196.237185,6.8e-05
+evt_0364,polymarket,8939,$btc break $25k before march 1st,0.1,0.30000000041999997,2025-09-04T16:52:23.115082,565291.198531,6e-06
+evt_0365,polymarket,10196,coinbase’s market cap be 1 week after it starts publicly trading happens,0.06,0.30427524209,2025-09-04T16:52:23.115082,489636.840329,61.074887
+evt_0366,polymarket,11987,"tesla announce a bitcoin purchase before march 1, 2021",0.91,0.30000001175999996,2025-09-04T16:52:23.115082,1278837.735124,0.000168
+evt_0367,polymarket,11988,"bitcoin or tesla have a higher market cap on march 1, 2021",0.94,0.30018814593,2025-09-04T16:52:23.115082,154400.485529,2.687799
+evt_0368,polymarket,11991,"100 million people have received a dose of an approved covid-19 vaccine in the us by april 1, 2021",0.95,0.30581025571,2025-09-04T16:52:23.115082,7116763.863114,83.003653
+evt_0369,polymarket,12015,"president trump be suspended from twitter before april 1, 2021",0.46,0.30000000007,2025-09-04T16:52:23.115082,160336.519211,1e-06
+evt_0370,polymarket,12016,andrew yang win the democratic primary for mayor of new york city in 2021,0.87,0.44315117032999995,2025-09-04T16:52:23.115082,1258244.218619,2045.016719
+evt_0371,polymarket,12017,"kim kardashian or kanye west file for divorce before march 1, 2021",0.57,0.36737010524999997,2025-09-04T16:52:23.115082,40940.904626,962.430075
+evt_0372,polymarket,12576,coinbase delist ripple (xrp) before they begin publicly trading,0.6,0.30000000651,2025-09-04T16:52:23.115082,176805.568527,9.3e-05
+evt_0373,polymarket,13107,"joe biden be inaugurated as president of the usa on january 20th, 2021",0.79,0.30286206298,2025-09-04T16:52:23.115082,8582604.040652,40.886614
+evt_0374,polymarket,18286,donald trump pardon a family member before inauguration day,0.08,0.3,2025-09-04T16:52:23.115082,122101.594931,0.0
+evt_0375,polymarket,25367,"$btc break $50k before april 1st, 2021",0.62,0.31666664874,2025-09-04T16:52:23.115082,1164000.478137,238.094982
+evt_0376,polymarket,29908,the titans or the ravens win their january 10th nfl wild card matchup,0.76,0.3,2025-09-04T16:52:23.116083,20653.74779,0.0
+evt_0377,polymarket,29919,trump complete his first term,0.61,0.30000000231,2025-09-04T16:52:23.116083,692311.018313,3.3e-05
+evt_0378,polymarket,30941,"joe biden be president of the usa on march 1, 2021",0.93,0.30000732109,2025-09-04T16:52:23.116083,5603735.590555,0.104587
+evt_0379,polymarket,31023,"the world is richest person be on february 27, 2021 happens",0.8,0.42061409807999994,2025-09-04T16:52:23.116083,182205.347577,1723.058544
+evt_0380,polymarket,31064,donald trump be impeached again before the end of his term,0.9,0.30000000021,2025-09-04T16:52:23.116083,269766.48903,3e-06
+evt_0381,polymarket,34767,"an official presidential inauguration take place in-person outside the us capitol on january 20th, 2021",0.3,0.3,2025-09-04T16:52:23.116083,41274.849967,0.0
+evt_0382,polymarket,35974,"the senate convict donald trump on impeachment by april 29, 2021",0.9,0.3000026019,2025-09-04T16:52:23.116083,449246.109862,0.03717
+evt_0383,polymarket,35976,"joe biden be officially inaugurated as president in-person outside the us capitol on january 20th, 2021",0.06,0.30000000014,2025-09-04T16:52:23.116083,874854.208294,2e-06
+evt_0384,polymarket,35983,"donald trump is twitter account be active on march 1, 2021",0.28,0.30000001029,2025-09-04T16:52:23.116083,135580.143423,0.000147
+evt_0385,polymarket,35988,"$2000 stimulus checks by february 28, 2021",0.21,0.30000001448999997,2025-09-04T16:52:23.116083,488335.604514,0.000207
+evt_0386,polymarket,40935,donald trump federally charged by february 20th,0.85,0.9795939411099999,2025-09-04T16:52:23.116083,155062.394444,9708.484873
+evt_0387,polymarket,40936,conor mcgregor win his ufc 257 match on january 23,0.91,0.30000000252,2025-09-04T16:52:23.116083,103855.267262,3.6e-05
+evt_0388,polymarket,42114,the rams or the packers win their jan 16th matchup,0.51,0.14243760564,2025-09-04T16:52:23.116083,4747.920188,0.0
+evt_0389,polymarket,42115,the buccaneers or the saints win their jan 17th matchup,0.68,0.3,2025-09-04T16:52:23.116083,21200.67645,0.0
+evt_0390,polymarket,42120,the browns or the chiefs win their jan 17th matchup,0.28,0.3,2025-09-04T16:52:23.116083,89077.426678,0.0
+evt_0391,polymarket,42121,the ravens or bills win their january 16th matchup,0.29,0.29460661227,2025-09-04T16:52:23.117086,9820.220409,0.0
+evt_0392,polymarket,42404,"yfi total supply be greater than 30,000 by march 15th",0.34,0.30024592813,2025-09-04T16:52:23.117086,56433.345679,3.513259
+evt_0393,polymarket,46924,how many tweets will @donaldjtrumpjr post from jan 18th to 25th,0.53,0.30000000385,2025-09-04T16:52:23.117086,157817.485837,5.5e-05
+evt_0394,polymarket,46928,"the us have fewer than 50,000 new covid-19 cases on any day before march 15, 2021",0.95,0.30008942765999996,2025-09-04T16:52:23.117086,1283321.582851,1.277538
+evt_0395,polymarket,47250,"donald trump be president of the usa on march 31, 2021",0.79,0.30010100195,2025-09-04T16:52:23.117086,6253674.443228,1.442885
+evt_0396,polymarket,48678,the green bay packers or the tampa bay buccaneers win the nfc championship,0.78,0.30000028266,2025-09-04T16:52:23.117086,149008.388504,0.004038
+evt_0397,polymarket,48681,the buffalo bills or the kansas city chiefs win the afc championship,0.48,0.30000026949999997,2025-09-04T16:52:23.117086,64464.326718,0.00385
+evt_0398,polymarket,57333,"defi dominance on coingecko be above 10% on march 15, 2021",0.34,0.43101919879999995,2025-09-04T16:52:23.117086,131944.146992,1871.70284
+evt_0399,polymarket,57337,how many senators will vote to convict donald trump on incitement by march 1,0.11,0.30005690328,2025-09-04T16:52:23.117086,229323.537104,0.812904
